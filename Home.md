@@ -1,1 +1,1 @@
-Welcome to the KATAMINO wiki!
+## Vous retrouverez la conception de notre jeu Katamino (Contexte, persona, user story, sketchs, storyboard et use case) sur les différentes pages disponibles sur le wiki 
